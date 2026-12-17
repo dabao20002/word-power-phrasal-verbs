@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#1e3a8a" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <meta name="apple-mobile-web-app-title" content="Word Power 片語" />
+  <meta name="description" content="Word Power 動詞片語（Phrasal Verbs）學習程式，依 17 個核心介副詞與高頻動詞系統化學習發音、中文多義與英文例句。" />
+  <title>Word Power 動詞片語學習</title>
+  <link rel="manifest" href="manifest.json" />
+  <link rel="icon" type="image/svg+xml" href="icons/icon.svg" />
+  <link rel="apple-touch-icon" href="icons/icon.svg" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <!-- 頂部控制區：左上方 Particle 下拉選單（含右邊展開按鈕）與統計資訊 -->
+    <header class="app-header">
+      <div class="header-top">
+        <div class="particle-selector" id="particleSelector">
+          <button
+            type="button"
+            class="particle-select-trigger"
+            id="particleSelectTrigger"
+            aria-haspopup="listbox"
+            aria-expanded="false"
+            aria-controls="particleMenu"
+            aria-label="選擇 Particle 介副詞"
+          >
+            <span class="trigger-main">
+              <span class="trigger-prefix">Particle</span>
+              <span class="trigger-value" id="selectedParticleText">out</span>
+            </span>
+            <span class="trigger-arrow-btn" aria-hidden="true">
+              <svg viewBox="0 0 20 20" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="5 8 10 13 15 8"></polyline>
+              </svg>
+            </span>
+          </button>
+
+          <ul
+            class="particle-menu"
+            id="particleMenu"
+            role="listbox"
+            aria-label="17 個 Particles 選擇清單"
+            hidden
+          ></ul>
+        </div>
+
+        <div class="header-meta">
+          <span class="app-brand">Word Power</span>
+          <span class="phrase-count" id="phraseCount">0 個片語</span>
+        </div>
+      </div>
+
+      <!-- Word Power 認知核心意象提示 -->
+      <div class="core-image-bar" id="coreImageBar">
+        <span class="core-image-tag">核心意象</span>
+        <span class="core-image-text" id="coreImageText"></span>
+      </div>
+    </header>
+
+    <!-- 片語列表區（每頁最多 10 筆） -->
+    <main class="phrase-main" id="phraseMain" aria-live="polite">
+      <div class="phrase-list" id="phraseList"></div>
+    </main>
+
+    <!-- 底部分頁列（超過 10 筆時顯示：<<, <, 頁碼, >, >>） -->
+    <footer class="pagination-bar" id="paginationBar" hidden>
+      <div class="pagination-controls" role="navigation" aria-label="片語列表分頁">
+        <button type="button" class="page-btn" id="btnFirstPage" aria-label="第 1 頁" title="第 1 頁">&lt;&lt;</button>
+        <button type="button" class="page-btn" id="btnPrevPage" aria-label="前頁" title="前頁">&lt;</button>
+        <div class="page-indicator" id="pageIndicator" aria-live="polite">1 / 4</div>
+        <button type="button" class="page-btn" id="btnNextPage" aria-label="下頁" title="下頁">&gt;</button>
+        <button type="button" class="page-btn" id="btnLastPage" aria-label="最後 1 頁" title="最後 1 頁">&gt;&gt;</button>
+      </div>
+    </footer>
+  </div>
+
+  <!-- 詞庫註冊器與 17 個 Particles 詞庫（相容 file:// 與 HTTP 伺服器） -->
+  <script src="data/registry.js"></script>
+  <script src="data/out.js"></script>
+  <script src="data/in.js"></script>
+  <script src="data/into.js"></script>
+  <script src="data/up.js"></script>
+  <script src="data/down.js"></script>
+  <script src="data/off.js"></script>
+  <script src="data/away.js"></script>
+  <script src="data/on.js"></script>
+  <script src="data/over.js"></script>
+  <script src="data/under.js"></script>
+  <script src="data/back.js"></script>
+  <script src="data/about.js"></script>
+  <script src="data/around.js"></script>
+  <script src="data/across.js"></script>
+  <script src="data/through.js"></script>
+  <script src="data/by.js"></script>
+  <script src="data/along.js"></script>
+
+  <!-- 核心功能模組 -->
+  <script src="js/sorter.js"></script>
+  <script src="js/speech.js"></script>
+  <script src="js/ui.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

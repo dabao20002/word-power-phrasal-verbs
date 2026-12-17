@@ -1,0 +1,19 @@
+{
+  "name": "Word Power 動詞片語學習",
+  "short_name": "Word Power",
+  "description": "學習 Word Power 17 個核心 Particles 動詞片語、發音、多義中文解釋與英文例句",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#e8edf5",
+  "theme_color": "#1e3a8a",
+  "icons": [
+    {
+      "src": "icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
