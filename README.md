@@ -15,7 +15,8 @@
   - 手機（iOS Safari / Android Chrome）開啟後可點選「加入主畫面」，即可像 App 一樣直式全螢幕使用。
 
 ## 本機開啟方式
-1. **筆電直接開啟**：直接用 Chrome / Edge / Safari 開啟 `index.html` 即可使用。
+1. **Windows 桌面直式視窗（推薦）**：直接雙擊 `run_word_power.bat`，即以直式手機比例（`440×860`）啟動獨立桌面視窗並支援全部 MP3 發音（需 Python 3.12 與 `pywebview`）。
+2. **瀏覽器直接開啟**：直接用 Chrome / Edge / Safari 開啟 `index.html` 即可使用。
 2. **本機伺服器（供手機同 Wi-Fi 測試或啟用 PWA）**：
    ```powershell
    npx --yes serve .
