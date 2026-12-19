@@ -1,10 +1,13 @@
-const CACHE_NAME = 'word-power-pv-v3';
+const CACHE_NAME = 'word-power-pv-v4';
 
 const ASSETS_TO_CACHE = [
   './',
   './index.html',
   './manifest.json',
   './icons/icon.svg',
+  './icons/apple-touch-icon.png',
+  './icons/icon-192.png',
+  './icons/icon-512.png',
   './css/styles.css',
   './js/sorter.js',
   './js/speech.js',

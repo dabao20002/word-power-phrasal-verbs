@@ -12,7 +12,8 @@
 
 ## 線上使用（筆電與手機共用）
 - **GitHub Pages 網址**：https://dabao20002.github.io/word-power-phrasal-verbs/
-  - 手機（iOS Safari / Android Chrome）開啟後可點選「加入主畫面」，即可像 App 一樣直式全螢幕使用。
+- **Android 手機安裝 APK**：直接前往 [GitHub Releases (`apk-latest`)](https://github.com/dabao20002/word-power-phrasal-verbs/releases/tag/apk-latest) 下載並安裝 `word-power-phrasal-verbs.apk`（V1+V2+V3 正式簽章版，直式全螢幕執行並支援 MP3 發音）。
+- **iOS 全螢幕 Web App（PWA）**：用 iPhone / iPad 的 Safari 開啟上方網址 → 點選底部「分享」按鈕 → 選擇「加入主畫面」，即可擁有桌面圖示並以無網址列全螢幕模式執行。
 
 ## 本機開啟方式
 1. **Windows 桌面直式視窗（推薦）**：直接雙擊 `run_word_power.bat`，即以直式手機比例（`440×860`）啟動獨立桌面視窗並支援全部 MP3 發音（需 Python 3.12 與 `pywebview`）。
